@@ -193,8 +193,6 @@ namespace ExaminationSystem
                         exam.Questions.Add(question);
 
                         Console.WriteLine("======================================================");
-
-
                     }
                 }
             }
